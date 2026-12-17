@@ -1,8 +1,8 @@
 {
-  "version": "0.2.25",
-  "downloadURL": "https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.25/BKSTMT-0.2.25.pkg",
-  "sha256": "0cb7e880733b0d67a822d22271aac6c908d1d75659c6acbccd6f3618dd7ef02a",
+  "version": "0.2.50",
+  "downloadURL": "https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.50/BKSTMT-0.2.50.pkg",
+  "sha256": "4b5b9716bffb763a449a332c6b4f362c643d1bc3392e481a83572df354d8bc4f",
   "minimumSystemVersion": "15.0",
   "automaticallyDownloads": true,
-  "notes": "Fix installed launch by replacing runner-only SwiftPM resource paths with the signed application resource paths and validating from Applications."
+  "notes": "Adds approved email and per-device activation, temporary replacement-Mac overlap, revocable access, safer merchant settings, a simpler profile workflow, flexible statement date entry, and clearer stale update-feed messages."
 }

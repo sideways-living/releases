@@ -3,94 +3,15 @@
     <channel>
         <title>BKSTMT</title>
         <item>
-            <title>0.2.50</title>
-            <pubDate>Thu, 17 Dec 2026 15:24:12 +1100</pubDate>
-            <sparkle:version>1082</sparkle:version>
-            <sparkle:shortVersionString>0.2.50</sparkle:shortVersionString>
+            <title>0.2.52</title>
+            <pubDate>Sun, 20 Dec 2026 01:50:29 +1100</pubDate>
+            <sparkle:version>1084</sparkle:version>
+            <sparkle:shortVersionString>0.2.52</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Adds approved email and per-device activation, temporary replacement-Mac overlap, revocable access, safer merchant settings, a simpler profile workflow, flexible statement date entry, and clearer stale update-feed messages.
+            <description sparkle:format="markdown"><![CDATA[LittleBank Go sample reports now use the supplied logo, seven icons and Hurme Geometric Sans 1 where installed.
 ]]></description>
-            <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.50/BKSTMT-0.2.50.zip" length="8377024" type="application/octet-stream" sparkle:edSignature="JEeWUFVyuEjfOBCzpkVCuJPXgxON3gzlp6XtY0HA4Fyn66KebQ4S8n9fccIkb+Ki3RGcw55ZX9lP0Y1v47nzBw=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.50/BKSTMT1082-1077.delta" sparkle:deltaFrom="1077" length="822370" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+g4KN0cG+lYYchcijecW7wvJ8V2QXvLOvQOnoRO55afCXvmNTh0CxL1Hyp0GBj7XacV/BSHtVREPY9oYfJ4PCQ=="/>
-                <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.50/BKSTMT1082-1076.delta" sparkle:deltaFrom="1076" length="821522" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vcRpLB4sqbQhdKiiqmlEiyabCTYrDfaSZMQC8a8sHZgLiETVsVI0k9NreqETsQcfiabo00ozKpsRIUnE5ZScCA=="/>
-                <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.50/BKSTMT1082-1075.delta" sparkle:deltaFrom="1075" length="832858" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="uMAUC3Z0tRnztF6rP0Um+EHLmehlWyCgBH/yMZfSAc9UQ5nPfLtvdV3i1KrlqH2+RkaP38VqYXr8Sc7IV1dNDQ=="/>
-                <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.50/BKSTMT1082-1074.delta" sparkle:deltaFrom="1074" length="826610" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6KLVeuGcoBVfafSWrBwBQDT334K9x4YWHHrNZ8++HSEuUHZOnXhsKMqTgBxpAvLgAw3mvp7tkTJdchIN+do5Dg=="/>
-                <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.50/BKSTMT1082-1072.delta" sparkle:deltaFrom="1072" length="856018" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="GlxEYGc4+/6JzUxEpyVqxNBekmZcmkfkH4aStfovCK40KahG4gFpr5TQmxtkDbPTV/Rsewaxx5RV2Gs++tF0Dg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.2.49</title>
-            <pubDate>Wed, 09 Dec 2026 16:54:48 +1100</pubDate>
-            <sparkle:version>1077</sparkle:version>
-            <sparkle:shortVersionString>0.2.49</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Added a hard protected footer zone to AMP transaction pages and validated rendered PDF clearance.
-]]></description>
-            <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.50/BKSTMT-0.2.49.zip" length="8292150" type="application/octet-stream" sparkle:edSignature="00JhzMKRkTSecL/4Rp8iNC2R1oWXB3w4kv6QoUyU1i8EsSAiCAk+XXRFyu9zXEkKN6ndfiHsZBFHPR4J157HAA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/sideways-living/bkstmt-updates/releases/download/BKSTMT-v0.2.49/BKSTMT1077-1076.delta" sparkle:deltaFrom="1076" length="13178" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wnpzLREyc32OyxsgL8DLggpNRwhVPh5ORRhDQGKx3IJAybYWdUw1hzwZDOSE5hu4l+IkKBPY8M3paIL1UwXnBw=="/>
-                <enclosure url="https://github.com/sideways-living/bkstmt-updates/releases/download/BKSTMT-v0.2.49/BKSTMT1077-1075.delta" sparkle:deltaFrom="1075" length="158830" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mkY3T9Rr/F/HfSiCC5PQuwIP3JY1tq9d4CkLA7pVnp4ZoakBTZhAmFRk+Qh1sBMYdta/A9C9c2DNAGDea0P1Dw=="/>
-                <enclosure url="https://github.com/sideways-living/bkstmt-updates/releases/download/BKSTMT-v0.2.49/BKSTMT1077-1074.delta" sparkle:deltaFrom="1074" length="157026" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="X0di5LOSR84oB1ngUONXC2X+lJBeaY9nPQpeIfSyScq/DgBJI5HheAHAOJGXuZg53IoSESDg1HnEBoEPYQauAQ=="/>
-                <enclosure url="https://github.com/sideways-living/bkstmt-updates/releases/download/BKSTMT-v0.2.49/BKSTMT1077-1072.delta" sparkle:deltaFrom="1072" length="448470" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yzOQrjIAdtD98HpdCc0Tqy2Erux9WlWQxIY80HRQLOy7B2LRmHAm9DvGnMrp7vwRJwKrHOaFm9jOUmbV5ZpvCg=="/>
-                <enclosure url="https://github.com/sideways-living/bkstmt-updates/releases/download/BKSTMT-v0.2.49/BKSTMT1077-1071.delta" sparkle:deltaFrom="1071" length="455494" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RR47I5uyGiNsmFpmUmH10uiazAmJNaSXDvn9L5BeByjhupFa1pLLpUtI4JCSLkDb8tQv/+RxfGLt8pltEG22Cw=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.2.48</title>
-            <pubDate>Wed, 09 Dec 2026 16:38:18 +1100</pubDate>
-            <sparkle:version>1076</sparkle:version>
-            <sparkle:shortVersionString>0.2.48</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Prevented AMP transaction tables from entering the footer area and added rendered-PDF clearance validation.
-]]></description>
-            <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.50/BKSTMT-0.2.48.zip" length="8292147" type="application/octet-stream" sparkle:edSignature="GJMzHt/FnFXxHL3ab5VyrPB63EtVbuCu49w9SNOUmFBCeC9j596EQ7pICb3GUmLTwVcqpAi+FkliGsxecwAZBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/sideways-living/bkstmt-updates/releases/download/BKSTMT-v0.2.48/BKSTMT1076-1075.delta" sparkle:deltaFrom="1075" length="158038" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="a+bmK1O4Vk1WEBj5bGD3vgWxyPE/j5o+175DZvP8XHK5BwkQ4XSSbeYI5KkjIysvcAbfG8xtCJQipL+Eo3L9Dw=="/>
-                <enclosure url="https://github.com/sideways-living/bkstmt-updates/releases/download/BKSTMT-v0.2.48/BKSTMT1076-1074.delta" sparkle:deltaFrom="1074" length="157630" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iv64lOLcrkfwqVdKZS5X6ZW+oNcWNLd2i3MDA5lw19eDMOCVTR/fdfvcmVo0YLJmBvV3S2ip6rKJTZer82ZVDQ=="/>
-                <enclosure url="https://github.com/sideways-living/bkstmt-updates/releases/download/BKSTMT-v0.2.48/BKSTMT1076-1072.delta" sparkle:deltaFrom="1072" length="451058" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cmqikxJ/8RgA45RAeXRNmYP2J8B55CIhmpQ+POBIqAH7lDpglig2OuWd17ZiMhAUVgSWMYEadnvF0qf5u8g+Ag=="/>
-                <enclosure url="https://github.com/sideways-living/bkstmt-updates/releases/download/BKSTMT-v0.2.48/BKSTMT1076-1071.delta" sparkle:deltaFrom="1071" length="453046" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Jwf6/Ql7ep08/fXWl/bx7JO/GDryp/GWMP59e++rLBvxvKDr4qhHcbp3K1PmiFjCo2Drzp4qo+oLB4MkmwalAQ=="/>
-                <enclosure url="https://github.com/sideways-living/bkstmt-updates/releases/download/BKSTMT-v0.2.48/BKSTMT1076-1070.delta" sparkle:deltaFrom="1070" length="455834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5ANLNDgg+Myzuql8Hc6WB+gI82PnJDAhcJ58HAtYy10i6qSjahgxzSEe+RGsQuzEmvdKFFUsfF9j1ugdrihNCg=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.2.47</title>
-            <pubDate>Wed, 09 Dec 2026 16:28:31 +1100</pubDate>
-            <sparkle:version>1075</sparkle:version>
-            <sparkle:shortVersionString>0.2.47</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Increased AMP transaction table text to 9 pixels.
-]]></description>
-            <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.50/BKSTMT-0.2.47.zip" length="8292095" type="application/octet-stream" sparkle:edSignature="RpZpGhSSbxXgqOlF/egSc4gwl0QisN0mnlhZDiC7nrdK757+zsCUpX1yiaUYZmVInar4Cv8TcKhjDmJzP2KgBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/sideways-living/bkstmt-updates/releases/download/BKSTMT-v0.2.47/BKSTMT1075-1074.delta" sparkle:deltaFrom="1074" length="107926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="SAtaJFp3TwiZ8KuByVaQHDcefFYDE3WiYrPFCvMi9lk0YlblrDZIyJH9obqC/Kbm3gIdFRBisbjOMCVoIgBVBw=="/>
-                <enclosure url="https://github.com/sideways-living/bkstmt-updates/releases/download/BKSTMT-v0.2.47/BKSTMT1075-1072.delta" sparkle:deltaFrom="1072" length="448926" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pTGJmvahsix3G1Lih9iLV24djcKpeRmGg5NmvFtYA/w+hzl9raYq6nZO+vf2YHHGVdFX9kD7bNvgZwGKMazcCw=="/>
-                <enclosure url="https://github.com/sideways-living/bkstmt-updates/releases/download/BKSTMT-v0.2.47/BKSTMT1075-1071.delta" sparkle:deltaFrom="1071" length="458826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="+eOUteWd4HyoEEz9Pg+Hxp0jRDYpb3Cl6z8CgV/A4FWVtaA+4jrfYX56bdgrgZA4L1z9N7ejOdKmB2pxqi0aCg=="/>
-                <enclosure url="https://github.com/sideways-living/bkstmt-updates/releases/download/BKSTMT-v0.2.47/BKSTMT1075-1070.delta" sparkle:deltaFrom="1070" length="457638" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="O3792g4KahXac+BHBEpCal1UiO9hJN1HhLDdaAuaIe1W7hHOjWAtCo0CfF8OncNWglxKK+Y2wo7CpBrJmjwyBQ=="/>
-                <enclosure url="https://github.com/sideways-living/bkstmt-updates/releases/download/BKSTMT-v0.2.47/BKSTMT1075-1069.delta" sparkle:deltaFrom="1069" length="454826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="AT671ShdW9zTqAO83gp5+Z3SDywDF45j1UlLFPcYRGR5U4ycR2I1cUFMiQrPb30n/zBrX8TU5FpmXispFYIzCA=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.2.46</title>
-            <pubDate>Wed, 09 Dec 2026 16:08:02 +1100</pubDate>
-            <sparkle:version>1074</sparkle:version>
-            <sparkle:shortVersionString>0.2.46</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="markdown"><![CDATA[Sets AMP transaction text to 8.5 points, fills transaction pages to 1 cm above the footer, and keeps closing information sections intact after the final transaction.
-]]></description>
-            <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.50/BKSTMT-0.2.46.zip" length="8292114" type="application/octet-stream" sparkle:edSignature="FYhoMkpY4+raIPfNvsreffzLZRsgb96HnEAXx7isdDafrSEFud4nnNYGukF9HevA9K3p9iy7uvi8nxMe8yJHCQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.46/BKSTMT1074-1072.delta" sparkle:deltaFrom="1072" length="450906" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="sO/G0gLVgGFwsJ93SoiRMiigImG8Mr5ysqKUWb3ietRz7w6fHOwytuq6VrK7BLGMHtcee4blrRVy08oyhNX/Cw=="/>
-                <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.46/BKSTMT1074-1071.delta" sparkle:deltaFrom="1071" length="448790" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="5e3Q8l3hG75GKkZGV0tzMOzKHIp5CUSsGOVDlmarIoG4DQYK3QhwphzshxfioeRHkNwOdgt7TcoJJ7gh8ltcCw=="/>
-                <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.46/BKSTMT1074-1070.delta" sparkle:deltaFrom="1070" length="449398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="l2icMlmec16QIMBom/EF9YHJeHmEY+6zU/EBVxnkszQE7R7iHpNPAhB/IONsQqLrUVr/OHSYUIyif1bFK3KPCQ=="/>
-                <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.46/BKSTMT1074-1069.delta" sparkle:deltaFrom="1069" length="455762" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WY2zS7PPMfU4EECy7sXI6l5+dklUsWBG99QwK610iciK4HFikYfx/4xLFSN5oY8bcPFP4XykXMivYqbCHVNGCQ=="/>
-                <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.46/BKSTMT1074-1068.delta" sparkle:deltaFrom="1068" length="455146" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mMRsMZF8dX+TGfWJGGOPYb0Zol0h6ptcUk3u6nWhD8RXlzFRGyCY1QjN7BWqVebsVhYu5ZNVT1cIVXF0H635CA=="/>
-            </sparkle:deltas>
+            <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.52/BKSTMT-0.2.52.zip" length="8963319" type="application/octet-stream" sparkle:edSignature="ISpoH16ZiwZSnUIbTP5PFXqkSyeWDLi1w1suxmP2eMdn6b2x7lDi10ZrDyJOT2EnEjT0kFHDAchhtVg0rtvTAw=="/>
         </item>
     </channel>
 </rss>

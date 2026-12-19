@@ -1,8 +1,8 @@
 {
-  "version": "0.2.50",
-  "downloadURL": "https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.50/BKSTMT-0.2.50.pkg",
-  "sha256": "4b5b9716bffb763a449a332c6b4f362c643d1bc3392e481a83572df354d8bc4f",
+  "version": "0.2.52",
+  "downloadURL": "https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.52/BKSTMT-0.2.52.pkg",
+  "sha256": "079ca0b725b60ad13ed14b294b8f57cb766a6044a22f6dd320790fba0f10f4d1",
   "minimumSystemVersion": "15.0",
   "automaticallyDownloads": true,
-  "notes": "Adds approved email and per-device activation, temporary replacement-Mac overlap, revocable access, safer merchant settings, a simpler profile workflow, flexible statement date entry, and clearer stale update-feed messages."
+  "notes": "LittleBank Go sample reports now use the supplied logo, seven icons and Hurme Geometric Sans 1 where installed."
 }

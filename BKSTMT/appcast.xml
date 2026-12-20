@@ -3,6 +3,20 @@
     <channel>
         <title>BKSTMT</title>
         <item>
+            <title>0.2.53</title>
+            <pubDate>Mon, 21 Dec 2026 00:17:07 +1100</pubDate>
+            <sparkle:version>1085</sparkle:version>
+            <sparkle:shortVersionString>0.2.53</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[Added the ABC Bank Australia classroom sample with daily balances and exam information blocks. Corrected LittleBank Go sample payment labels, description wrapping, text sizes and footer clearance.
+]]></description>
+            <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.53/BKSTMT-0.2.53.zip" length="9686435" type="application/octet-stream" sparkle:edSignature="SDGTZf+LtEP+yqD/WyO6Y782T40cRqiNjF4vGJTIPUXNqACGzMTG+hRp/d8uddMhVsp4Z9pakXkPSJjvajk3Aw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.53/BKSTMT1085-1084.delta" sparkle:deltaFrom="1084" length="1147138" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dshaHDY1H1Ke7S/0AhnGgNi+/CWpdiTIPy8muiC/GeQJOX0ZDNHrjd1o9HVtmyWSroEDdIL3nwcFwGc7j/sVDA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.2.52</title>
             <pubDate>Sun, 20 Dec 2026 01:50:29 +1100</pubDate>
             <sparkle:version>1084</sparkle:version>

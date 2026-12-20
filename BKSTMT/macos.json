@@ -1,8 +1,8 @@
 {
-  "version": "0.2.52",
-  "downloadURL": "https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.52/BKSTMT-0.2.52.pkg",
-  "sha256": "079ca0b725b60ad13ed14b294b8f57cb766a6044a22f6dd320790fba0f10f4d1",
+  "version": "0.2.53",
+  "downloadURL": "https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.53/BKSTMT-0.2.53.pkg",
+  "sha256": "4b595a2b3bfff7832042c63b194bb53abdd8ea951964b8bc1eb7e2307946fcf1",
   "minimumSystemVersion": "15.0",
   "automaticallyDownloads": true,
-  "notes": "LittleBank Go sample reports now use the supplied logo, seven icons and Hurme Geometric Sans 1 where installed."
+  "notes": "Added the ABC Bank Australia classroom sample with daily balances and exam information blocks. Corrected LittleBank Go sample payment labels, description wrapping, text sizes and footer clearance."
 }

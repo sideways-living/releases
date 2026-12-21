@@ -1,8 +1,8 @@
 {
-  "version": "0.2.53",
-  "downloadURL": "https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.53/BKSTMT-0.2.53.pkg",
-  "sha256": "4b595a2b3bfff7832042c63b194bb53abdd8ea951964b8bc1eb7e2307946fcf1",
+  "version": "0.2.54",
+  "downloadURL": "https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.54/BKSTMT-0.2.54.pkg",
+  "sha256": "395114a49ad71658bb9d739f01d6aa23a059ca433ebccae0723525a29d75e70e",
   "minimumSystemVersion": "15.0",
   "automaticallyDownloads": true,
-  "notes": "Added the ABC Bank Australia classroom sample with daily balances and exam information blocks. Corrected LittleBank Go sample payment labels, description wrapping, text sizes and footer clearance."
+  "notes": "ABC classroom samples now show numbered stores by brand and store number without the suburb. The opening balance row matches single-line transactions."
 }

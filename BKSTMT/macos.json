@@ -1,8 +1,8 @@
 {
-  "version": "0.2.54",
-  "downloadURL": "https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.54/BKSTMT-0.2.54.pkg",
-  "sha256": "395114a49ad71658bb9d739f01d6aa23a059ca433ebccae0723525a29d75e70e",
+  "version": "0.2.57",
+  "downloadURL": "https://github.com/sideways-living/releases/releases/download/BKSTMT-v0.2.57/BKSTMT-0.2.57.pkg",
+  "sha256": "36d6bc54c46800c8a63553fd3c422e26f7d173468d91770ebccf2db4293e4230",
   "minimumSystemVersion": "15.0",
   "automaticallyDownloads": true,
-  "notes": "ABC classroom samples now show numbered stores by brand and store number without the suburb. The opening balance row matches single-line transactions."
+  "notes": "Yellowbank samples now show salaries first each day, include finish-date payments and use consistent black transaction text. Saved and new salary rows show the employer. Every page is labelled as a sample."
 }
